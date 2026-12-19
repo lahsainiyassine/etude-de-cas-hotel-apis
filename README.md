@@ -2,8 +2,17 @@
 
 Dépôt : `https://github.com/lahsainiyassine/etude-de-cas-hotel-apis`
 
-## Capture d'écran d'exécution
 
-Commande exécutée : `.\mvnw.cmd test (hotel-backend)`
+## Captures d'écran d'exécution
 
-![Capture d'exécution - etude-de-cas-hotel-apis](screenshots/execution.png)
+### 1. API REST Hôtel — Création et liste des réservations (`:8085/api/reservations`)
+![API REST Hôtel — Création et liste des réservations (`:8085/api/reservations`)](screenshots/01-rest-reservations.png)
+
+### 2. Requête GraphQL `reservations` (`POST /graphql`)
+![Requête GraphQL `reservations` (`POST /graphql`)](screenshots/02-graphql-reservations.png)
+
+### 3. Métriques Micrometer / Prometheus (`/actuator/prometheus`)
+![Métriques Micrometer / Prometheus (`/actuator/prometheus`)](screenshots/03-actuator-prometheus.png)
+
+### 4. Tests d'intégration et benchmark Hôtel APIs
+![Tests d'intégration et benchmark Hôtel APIs](screenshots/04-tests-et-benchmark.png)
